@@ -20,9 +20,3 @@ b) your .wdba data can be accessed from any location.
 no need of datasource ; so we can say wnosql has remote database connection.
 c) You can store 1 Thrillions of data using WNOSQL.
 d) All .wdba data will be stored in a encrypted form that cannot be viewed by hackers.
-
-Note:
-======
-Professional can see only 1% of WNOSQL features but remaining 99% of wnosql features
-
-are hidden from hackers..
