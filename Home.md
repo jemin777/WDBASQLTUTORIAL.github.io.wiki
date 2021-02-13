@@ -30,6 +30,14 @@ This GNUGPL license is for only Professional Edition only. But enterprise editio
 
 since WNOSQL Securable database is World No:1 Securable database and it is dual Licensed invented by wilmix jemin j (Jemin Information Technology).
 
+About WNOSQL Professional  Edition 
+==================================
+
+WNOSQL Professional Edition comes  with (CWE Editor) - wnosql PLSQL and  WNOSQL Queries 
+for  professional  use only.
+
+
+
 
 Note: used only with java/j2ee, writ technologies(Oakjava7,cdollar,jdollar,etc), Dotnet,php,etc. but not used with Python Programming language.
 
