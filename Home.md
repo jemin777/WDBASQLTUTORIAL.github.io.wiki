@@ -39,8 +39,7 @@ for  professional  use only.
 
 
 
-Note: used only with java/j2ee, writ technologies(Oakjava7,cdollar,jdollar,etc), Dotnet,php,etc. but not used with Python Programming language.
-
-
+Note: used only with java/j2ee, writ technologies(Oakjava7,cdollar,jdollar,etc), Dotnet,python,etc.
+ Database connection for python and Advanced Wnosql queries will be implemented in Wnosql version -2.
 
 
