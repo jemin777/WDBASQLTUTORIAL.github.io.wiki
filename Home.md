@@ -1,3 +1,7 @@
+
+<img width="274" height="341" alt="image" src="https://github.com/user-attachments/assets/f5e5178f-d67c-45a8-8441-921af5ab0b1d" />
+
+
 Welcome to the WDBASQLTUTORIAL wiki!
 ========================================
 
