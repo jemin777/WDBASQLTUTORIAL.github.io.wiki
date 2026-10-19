@@ -40,8 +40,17 @@ The following features are fully implemented, tested, and officially supported i
 - Row Selection
 - Aggregate Operations
 
-### Note : Use only this features for Wnosql Version 1.0. Remaining things are covered in Wnosql Version 2.
+### Note:
 
+Only the features listed in the "WNoSQL Version 1.0 Database Features",
+"Security Features", and "Programming Features" sections are officially
+supported in WNoSQLDB Version 1.0.
+
+Features not listed in the Version 1.0 feature set are outside the scope
+of this release and are planned for future versions of WNoSQLDB.
+
+Unsupported or future functionality should not be considered a software
+defect or bug in Version 1.0.
 
 ### Security Features
 
@@ -113,7 +122,22 @@ For complete usage instructions, examples, and syntax reference, please refer to
 
 WNoSQLDB Version 1.0
 
-Status: Stable Release
+Version Status : Stable Release
+
+Release Scope : Version 1.0
+
+Supported Languages :
+- Java
+- C#
+
+Planned for Version 2 :
+- Python Integration
+- Dotweb5.0 Integration
+- Transaction Processing
+- Join Operations
+- Authentication
+- Authorization
+- Additional Database Features
 
 
 WNOSQL Securable Database for ProfessionalEdition
@@ -137,3 +161,5 @@ Official github site  Url: https://jemin777.github.io/WDBASQLTUTORIAL.github.io/
 Note:  used  only  with  java/j2ee, writ technologies(Oakjava7,jdollar,etc), Dotnet,python,etc.
 Database connection  for python and Advanced wnosql queries are implemented in Wnosql version -2.and
 will be released soon.
+
+
